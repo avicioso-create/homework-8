@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Adrian Vicioso, Strength Coach</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="main-header">
+        <img src="Artboard 3-100.jpg" alt="Company logo" class="header-logo">
+        <div class="header-text">
+            <h1>Home</h1>
+            <p>Adrian Vicioso, Strength Coach</p>
+        </div>
+    </header>
+
+    <main class="card-grid">
+        <section class="card">
+            <h2>Welcome to the Best Routine</h2>
+            <p>This is 300 Training.</p>
+            <img src="300.png" alt="300 training logo" class="card-img">
+        </section>
+
+        <section class="card">
+            <h2>The 90-Day Transformation</h2>
+            <p>This is the first website that gives you the famous routine that changes your body in 90 days.</p>
+            <h3>In just 90 days, you will have the body you need</h3>
+            <ul class="benefits-list">
+                <li>Designed by a certified Strength Coach</li>
+                <li>Be ready to be transformed</li>
+            </ul>
+            <img src="Adrian-Vicioso.jpg" alt="Adrian Vicioso, creator of the routine" class="card-img">
+        </section>
+
+        <!-- 1. Button changes content -->
+        <section class="card">
+            <h2>Today's Workout</h2>
+            <p id="workout-text">Press the button to see a workout.</p>
+            <button type="button" id="workout-button" class="action-button">Show Workout</button>
+        </section>
+
+        <!-- 2. Style changes on input -->
+        <section class="card">
+            <h2>Set Your Goal</h2>
+            <label for="goal-input">What is your 90-day goal?</label>
+            <input type="text" id="goal-input" class="text-input" placeholder="Example: Lose 15 pounds">
+            <p id="goal-preview">Your goal will show here.</p>
+        </section>
+
+        <!-- 3. Dynamic list -->
+        <section class="card">
+            <h2>My Exercise List</h2>
+            <label for="exercise-input">Add an exercise:</label>
+            <div class="add-row">
+                <input type="text" id="exercise-input" class="text-input" placeholder="Example: 50 squats">
+                <button type="button" id="add-exercise-button" class="action-button">Add</button>
+            </div>
+            <ul id="exercise-list" class="exercise-list"></ul>
+        </section>
+
+        <!-- 4. Form with JavaScript validation -->
+        <section class="card">
+            <h2>Book a Free Assessment</h2>
+            <!-- novalidate turns off the browser's pop-up bubbles so our JavaScript handles validation -->
+            <form id="assessment-form" novalidate>
+                <div class="form-field">
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="fullName" class="text-input"
+                           autocomplete="name" placeholder="Example: Maria Lopez"
+                           required aria-describedby="full-name-error">
+                    <p id="full-name-error" class="error-message" aria-live="polite"></p>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" class="text-input"
+                           autocomplete="email" placeholder="Example: maria@email.com"
+                           required aria-describedby="email-error">
+                    <p id="email-error" class="error-message" aria-live="polite"></p>
+                </div>
+
+                <div class="form-field">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone" class="text-input"
+                           autocomplete="tel" placeholder="Example: 626-555-1234"
+                           required aria-describedby="phone-error">
+                    <p id="phone-error" class="error-message" aria-live="polite"></p>
+                </div>
+
+                <div class="form-field">
+                    <label for="training-goal">Training goal</label>
+                    <select id="training-goal" name="trainingGoal" class="text-input"
+                            required aria-describedby="training-goal-error">
+                        <option value="">Choose one</option>
+                        <option value="lose-weight">Lose weight</option>
+                        <option value="build-muscle">Build muscle</option>
+                        <option value="get-stronger">Get stronger</option>
+                        <option value="sports-performance">Improve sports performance</option>
+                    </select>
+                    <p id="training-goal-error" class="error-message" aria-live="polite"></p>
+                </div>
+
+                <button type="submit" class="action-button">Book My Assessment</button>
+                <p id="form-message" class="form-message" role="status"></p>
+            </form>
+        </section>
+
+        <!-- 5. Bonus: fetch() from a free public API -->
+        <section class="card">
+            <h2>Coach's Tip of the Day</h2>
+            <p id="tip-text" class="tip-text">Press the button to get a tip.</p>
+            <button type="button" id="tip-button" class="action-button">Get a Tip</button>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Created by Adrian Vicioso.</p>
+    </footer>
+</body>
+</html>
